@@ -1,0 +1,26 @@
+server:
+  port: 8081
+
+jwt:
+
+  secret: "Y2Y4ZTM1YmYtYjYyMC00ZDllLTlhZTMtZDY2ZDU4ZTMxZmE5Cg=="
+
+spring:
+  application:
+    name: safe_work
+  datasource:
+    url: jdbc:mysql://localhost:3306/SafeWork?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&createDatabaseIfNotExist=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+logging:
+  level:
+    org.hibernate: WARN
